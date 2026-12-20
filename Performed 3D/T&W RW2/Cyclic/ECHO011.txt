@@ -1,0 +1,149 @@
+
+
+********************************************************************************
+                                PERFORM3D
+                        PROGRAM VERS 10.0.0.1016 ST   
+********************************************************************************
+ 64 bit. Date = 03/14/26
+
+
+ *************************
+ RUN NEXT ANALYSIS IN LIST
+ *************************
+
+ ANALYSIS NUMBER    =  11
+ PRECEDING ANALYSIS =  10
+
+ STATE 010 RESTORED
+
+ **************************************
+ *NODALOAD : NODAL LOAD PATTERN NO.   1
+ **************************************
+
+   Pattern Name   = DL10    
+   Description    = -1.5%                                   
+
+ *******************************
+ NODAL LOADS FOR PATTERN NO.   1
+ *******************************
+
+      Node         H1          H2           V         H1          H2           V
+     Number       Force       Force       Force      Moment      Moment      Moment
+
+         61 -2.5880E-03  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+         62 -2.5880E-03  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+         63 -2.5880E-03  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+         64 -2.5880E-03  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+         65 -2.5880E-03  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+
+      Total -1.2940E-02  0.0000E+00  0.0000E+00
+
+ ***********************************
+ *GPUSH : GENERAL PUSH-OVER ANALYSIS
+ ***********************************
+
+    Load Case Name  = -1.5%                                   
+    Analysis Number = 11
+
+ NODAL LOADS (FOR UNIT LOAD FACTOR)
+
+   Pattern        Scale
+   Name          Factor
+
+   DL10      1.0000E+00
+
+   H1 base shear =  -1.294E-02,  H2 base shear =   0.000E+00
+
+ ALL DRIFTS ARE CONTROLLED DRIFTS
+
+ NONLINEAR ANALYSIS
+
+   Drift ratio increment              =  3.0000E-02
+   Reference drift                    = DR1     
+   Key for pre-yield part (0 = yes)   =    0
+   No. of displacement steps (approx) =   50
+   Max. substeps in any step          =  100
+   Limit state to stop analysis       = DRFT1   
+
+ APPLIED LOAD PATTERNS
+
+   Pattern  Pattern      Beginning    Multiplier
+      Type  Name        Multiplier     Increment  Description
+
+      Node  DL10        0.0000E+00    1.0000E+00  -1.5%                                   
+
+ RESULTANT APPLIED LOADS (FOR UNIT LOAD FACTOR)
+
+     H1 Load     H2 Load      V Load
+
+ -1.2940E-02  0.0000E+00  0.0000E+00
+
+ Time to assemble stiffness (secs)  =    0.00E+00
+ Time to factorize stiffness (secs) =    0.00E+00
+
+
+ ANALYSIS STEPS
+
+   Step   Time in  Advancing  Correcting
+    No.   Seconds   Substeps    Substeps
+
+      1      0.00          1
+      2      0.01          2
+      3      0.00          2
+      4      0.00          2
+      5      0.00          2
+      6      0.00          2
+      7      0.01          4
+      8      0.00          4
+      9      0.00          6           1
+     10      0.01          4
+     11      0.00          2
+     12      0.00          4
+     13      0.01          3
+     14      0.00          1
+     15      0.00          1
+     16      0.00          1           1
+     17      0.00          3
+     18      0.01          1
+     19      0.00          1
+     20      0.00          1
+     21      0.00          1
+     22      0.01          2
+     23      0.00          2
+     24      0.00          1
+     25      0.00          4
+     26      0.01          8
+     27      0.00          4           1
+     28      0.00          4
+     29      0.00          2
+     30      0.01          1
+     31      0.00          1
+     32      0.00          3
+     33      0.01          2
+     34      0.00          3
+     35      0.00          1
+     36      0.00          1
+     37      0.00          1
+     38      0.01          2
+     39      0.00          1
+     40      0.00          1
+     41      0.00          1
+     42      0.01          3
+     43      0.00          1           1
+     44      0.00          2           2
+     45      0.00          2           2
+     46      0.01          2           2
+     47      0.00          2           2
+     48      0.00          2           2
+     49      0.01          3
+
+  Total      0.10
+
+ ENERGY BALANCE
+
+     Internal     External      Elastic      Plastic    Elem Load      P-Delta
+   1.7647E+02   1.7657E+02   9.6354E+00   1.6684E+02   0.0000E+00   0.0000E+00
+
+ *************************
+ *GPUSH ANALYSIS COMPLETED
+ *************************

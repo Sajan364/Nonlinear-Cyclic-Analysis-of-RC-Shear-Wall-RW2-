@@ -1,0 +1,92 @@
+
+
+********************************************************************************
+                                PERFORM3D
+                        PROGRAM VERS 10.0.0.1016 ST   
+********************************************************************************
+ 64 bit. Date = 03/14/26
+
+
+ *************************
+ RUN NEXT ANALYSIS IN LIST
+ *************************
+
+ ANALYSIS NUMBER    =   1
+ PRECEDING ANALYSIS =   0
+
+ STATE 000 RESTORED
+
+ **************************************
+ *NODALOAD : NODAL LOAD PATTERN NO.   1
+ **************************************
+
+   Pattern Name   = NL1     
+   Description    = Gravity Load                            
+
+ *******************************
+ NODAL LOADS FOR PATTERN NO.   1
+ *******************************
+
+      Node         H1          H2           V         H1          H2           V
+     Number       Force       Force       Force      Moment      Moment      Moment
+
+         61  0.0000E+00  0.0000E+00 -6.7500E+00  0.0000E+00  0.0000E+00  0.0000E+00
+         62  0.0000E+00  0.0000E+00 -2.4000E+01  0.0000E+00  0.0000E+00  0.0000E+00
+         63  0.0000E+00  0.0000E+00 -3.4500E+01  0.0000E+00  0.0000E+00  0.0000E+00
+         64  0.0000E+00  0.0000E+00 -2.4000E+01  0.0000E+00  0.0000E+00  0.0000E+00
+         65  0.0000E+00  0.0000E+00 -6.7500E+00  0.0000E+00  0.0000E+00  0.0000E+00
+
+      Total  0.0000E+00  0.0000E+00 -9.6000E+01
+
+ ***************************************
+ *SGRAV : STANDARD GRAVITY LOAD ANALYSIS
+ ***************************************
+
+    Load Case Name  = Gravity Load                            
+    Analysis Number =  1
+
+ NODAL LOADS (FOR UNIT LOAD FACTOR)
+
+   Pattern        Scale
+   Name          Factor
+
+   NL1       1.0000E+00
+
+ LINEAR ANALYSIS
+
+   Load factor increment =  1.0000E+00
+
+ APPLIED LOAD PATTERNS
+
+   Pattern  Pattern      Beginning    Multiplier
+      Type  Name        Multiplier     Increment  Description
+
+      Node  NL1         0.0000E+00    1.0000E+00  Gravity Load                            
+
+ RESULTANT APPLIED LOADS (FOR UNIT LOAD FACTOR)
+
+     H1 Load     H2 Load      V Load
+
+  0.0000E+00  0.0000E+00 -9.6000E+01
+
+ Time to assemble stiffness (secs)  =    0.00E+00
+ Time to factorize stiffness (secs) =    0.00E+00
+
+
+ ANALYSIS STEPS
+
+   Step   Time in  Advancing  Correcting
+    No.   Seconds   Substeps    Substeps
+
+      1      0.01          1
+
+  Total      0.01
+
+ ENERGY BALANCE
+
+     Internal     External      Elastic      Plastic    Elem Load      P-Delta
+   9.7346E-01   9.7346E-01   9.7346E-01   0.0000E+00   0.0000E+00   0.0000E+00
+
+ *************************
+ *SGRAV ANALYSIS COMPLETED
+ *************************

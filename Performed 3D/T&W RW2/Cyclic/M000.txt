@@ -1,0 +1,44 @@
+ ******************************
+ PERFORM3D FILE : D:\Performed 3D\T&W RW2\Cyclic\M000.txt
+ RESULTS FOR MODE SHAPE ANALYSIS
+ ******************************
+
+ Analysis No. =   0
+ Description = Standard Modes                          
+
+ Time to assemble stiffness (secs)  =    0.00E+00
+ Time to factorize stiffness (secs) =    0.00E+00
+
+ Accuracy check. Max lost digits    =   3
+    For a well conditioned stiffness the number of
+    lost digits will be small. If the number exceeds
+    about 8, the stiffness is less well conditioned,
+    but is probably OK. If the number exceeds about
+    10, the stiffness is poorly conditioned and the
+    analysis may be inaccurate.
+
+ Max iteratons for any eigenvalue (analysis stops) =  100
+
+ Iteration    Approximations to next 3 eigenvalues. Shift =  0.0000E+00
+         1    3.0229E+01  9.9349E+02  8.7913E+03
+
+ Found mode   1 of   3. Eigenvalue =  3.0229E+01, Period =  1.1428E+00, Time (sec) =      0.00
+
+ Found mode   2 of   3. Eigenvalue =  9.9349E+02, Period =  1.9934E-01, Time (sec) =      0.00
+
+ Found mode   3 of   3. Eigenvalue =  8.7913E+03, Period =  6.7012E-02, Time (sec) =      0.00
+
+ NUMBER OF MODES FOUND      =    3
+ NUMBER OF ITERATIONS       =    1
+ NUMBER OF STIFFNESS SHIFTS =    0
+
+ ***************************************************
+ EFFECTIVE MODAL MASSES AS PROPORTIONS OF TOTAL MASS
+ ***************************************************
+
+   Mode       Period  H1-Directn  H2-Directn   V-Directn  Cumulative  Cumulative  Cumulative
+    No.        (sec)   for Mode    for Mode     for Mode  H1-Directn  H2-Directn   V-Directn
+
+      1   1.1428E+00      0.0000      1.0000      0.0000      0.0000      1.0000      0.0000
+      2   1.9934E-01      0.0000      0.0000      0.0000      0.0000      1.0000      0.0000
+      3   6.7012E-02      1.0000      0.0000      0.0000      1.0000      1.0000      0.0000
