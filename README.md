@@ -59,3 +59,4 @@ Thomsen, J. H., and Wallace, J. W. (2004). Experimental study of reinforced conc
 ## Disclaimer
 
 This repository is intended for educational, research, and technical demonstration purposes. The numerical model and results are based on the referenced experimental study and should not be used directly for engineering design without independent verification.
+![image alt](https://github.com/Sajan364/Nonlinear-Cyclic-Analysis-of-RC-Shear-Wall-RW2-/blob/73f161dd62057d54bcf8a5fb36220228a4693d3a/Screenshot%202026-12-20%20130446.png)
